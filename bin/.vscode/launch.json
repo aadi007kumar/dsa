@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "palindromeString",
+            "request": "launch",
+            "mainClass": "TwoPointers.palindromeString",
+            "projectName": "DSA_f4edb38b"
+        },
+        {
+            "type": "java",
+            "name": "Debug Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "projectName": "DSA"
+        }
+    ]
+}
